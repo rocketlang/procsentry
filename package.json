@@ -1,0 +1,17 @@
+{
+  "name": "procsentry",
+  "version": "0.1.2",
+  "description": "The supervisor sanity-check: tell a zombie from a live process, catch crash-storms and duplicate supervision. Runs alongside systemd/PM2. Linux, zero-dependency.",
+  "type": "module",
+  "bin": { "procsentry": "bin/procsentry.mjs" },
+  "exports": { ".": "./lib/checks.mjs" },
+  "license": "AGPL-3.0-only",
+  "engines": { "node": ">=18" },
+  "files": ["bin", "lib", "README.md", "LICENSE"],
+  "keywords": ["systemd", "pm2", "supervisor", "zombie", "process", "monitoring", "observability", "devops", "sre", "linux", "crash-loop", "orphan", "duplicate-supervision"],
+  "author": "ANKR",
+  "repository": { "type": "git", "url": "git+https://github.com/rocketlang/procsentry.git" },
+  "homepage": "https://github.com/rocketlang/procsentry#readme",
+  "bugs": { "url": "https://github.com/rocketlang/procsentry/issues" },
+  "scripts": { "test": "node test.mjs" }
+}
