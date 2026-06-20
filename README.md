@@ -4,6 +4,8 @@
 
 Linux · Node ≥18 · **zero dependencies** · AGPL-3.0.
 
+![procsentry demo](demo.gif)
+
 ```bash
 npx procsentry            # audit this host
 npx procsentry --json     # machine-readable
